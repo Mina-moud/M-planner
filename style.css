@@ -1,0 +1,84 @@
+body{
+    background-color: lightgray;
+   
+}
+
+.day1,.day2,.day3,.day4,.day4,.day5,.day6,.day7{
+    background-color:cadetblue;
+    width: 150px;
+    height: 50px;
+    padding: 10px 10px;
+    font-size: 17px;
+}
+table{
+    width:80%;
+}
+#H{
+    width: 20%;
+}
+#T{
+    width: 30%;
+}
+#D{
+    width: 40%;
+}
+#Hinp1,#Tinp1,#Dinp1,#Hinp2,#Tinp2,#Dinp2,#Hinp3,#Tinp3,#Dinp3,#Hinp4,#Tinp4,#Dinp4,#Hinp5,#Tinp5,#Dinp5,#Hinp6,#Tinp6,#Dinp6,#Hinp7,#Tinp7,#Dinp7{
+    width:90%;
+}
+.ent1,.ent2,.ent3,.ent4,.ent5,.ent6,.ent7{
+    background-color: darkturquoise;
+}
+.sundayP,.mondayP,.tuesdayP,.wednesdayP,.thursdayP,.fridayP,.saturdayP{
+    display: none;
+}
+.theme{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 150px;
+    height: 25px;
+    background-color: mistyrose;
+}
+.theme2{
+        position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 150px;
+    height: 25px;
+}
+.list1,.list2,.list3,.list4,.list5,.list6,.list7{
+    border-collapse: collapse;
+    width: 80%;
+}
+#hour{
+    width: 20%;
+}
+#task{
+    width: 30%;
+}
+#disc{
+    width: 40%;
+}
+#hour,#task,#disc{
+    border:teal solid ;
+}
+#done1,#done2,#done3,#done4,#done5,#done6,#done7{
+    background-color:darkturquoise ;
+}
+.stickers{
+    display: none;
+}
+.img{
+    width: 100px;
+    height: 100px;
+  margin-bottom: 50px;   
+    position: absolute;
+}
+.STI{
+    position: fixed;
+    right: 0;
+    bottom: 30px;
+    width: 150px;
+    height: 25px;
+    background-color: mistyrose; 
+}
